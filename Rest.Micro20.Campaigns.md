@@ -11,6 +11,7 @@
 ### Action: `POST /micro20/campaigns`
 ### Body parameters:
 - `Name` (*string*, required)
+
 ### Returns: [Campaign][CampaignModel]
 
 <br/>
@@ -20,10 +21,12 @@
 ### Action: `GET /micro20/campaigns/{id}`
 ### Route parameters:
 - `Id` (*Guid*, required)
+
 ### Returns: [Campaign][CampaignModel]
 
 <br/>
 
 ## Get all campaigns for a user
 ### Action: `GET /micro20/campaigns`
+
 ### Returns: [Campaign][CampaignModel][]
