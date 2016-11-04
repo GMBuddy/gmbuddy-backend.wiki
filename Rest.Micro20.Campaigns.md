@@ -7,7 +7,7 @@
 ### Body parameters:
 - `Name` (*string*, required)
 
-<hr/>
+<br/>
 
 ## Get a campaign
 
