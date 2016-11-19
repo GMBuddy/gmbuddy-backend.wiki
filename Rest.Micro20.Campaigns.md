@@ -1,6 +1,8 @@
+[CampaignView]: /GMBuddy/gmbuddy-backend/wiki/Models.Micro20#campaignview "Microlite 20 Campaign"
+
 # Microlite 20 Campaigns REST API
 
-[CampaignView]: /GMBuddy/gmbuddy-backend/wiki/Models.Micro20#campaignview "Microlite 20 Campaign"
+Fields are required unless explicitly stated as optional.
 
 ## Table of contents
 - [Create a campaign](#create-a-campaign)
@@ -9,8 +11,9 @@
 
 ## Create a campaign
 ### Action: `POST /micro20/campaigns`
+
 ### Body parameters:
-- `Name` (*string*, required)
+- `Name` (*string*)
 
 ### Returns: [CampaignView][CampaignView]
 
@@ -20,7 +23,7 @@
 
 ### Action: `GET /micro20/campaigns/{id}`
 ### Route parameters:
-- `Id` (*Guid*, required)
+- `Id` (*string*)
 
 ### Returns: [CampaignView][CampaignView]
 
