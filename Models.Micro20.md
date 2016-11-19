@@ -48,7 +48,7 @@ Return models are those that can be returned by API routes. The fields listed wi
 - `campaignId` (*string*)
 - `name` (*string*)
 - `gmUserId` (*string*)
-- `characters` (*[CharacterSheet](#CharacterSheet)*[] | *null*)
+- `characters` (*[CharacterSheet](#charactersheet)*[] | *null*)
 
 ### CharacterSheet
 - `Details` (*object*)
