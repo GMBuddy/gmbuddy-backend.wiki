@@ -1,6 +1,6 @@
 # Microlite 20 Campaigns REST API
 
-[CampaignModel]: /GMBuddy/gmbuddy-backend/wiki/Models.Micro20.Campaign "Microlite 20 Campaign"
+[CampaignView]: /GMBuddy/gmbuddy-backend/wiki/Models.Micro20#CampaignView "Microlite 20 Campaign"
 
 ## Table of contents
 - [Create a campaign](#create-a-campaign)
@@ -12,7 +12,7 @@
 ### Body parameters:
 - `Name` (*string*, required)
 
-### Returns: [Campaign][CampaignModel]
+### Returns: [CampaignView][CampaignView]
 
 <br/>
 
@@ -22,11 +22,11 @@
 ### Route parameters:
 - `Id` (*Guid*, required)
 
-### Returns: [Campaign][CampaignModel]
+### Returns: [CampaignView][CampaignView]
 
 <br/>
 
 ## Get all campaigns for a user
 ### Action: `GET /micro20/campaigns`
 
-### Returns: [Campaign][CampaignModel][]
+### Returns: [CampaignView][CampaignView][]
